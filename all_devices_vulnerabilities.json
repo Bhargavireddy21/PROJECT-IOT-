@@ -1,0 +1,1757 @@
+{
+    "Hon Hai Precision Ind. Co., Ltd._Unknown": [],
+    "Samsung Electronics_Unknown": [
+        {
+            "id": "CVE-2022-36621",
+            "sourceIdentifier": "cve@mitre.org",
+            "published": "2022-09-01T21:15:10.367",
+            "lastModified": "2024-11-21T07:13:25.633",
+            "vulnStatus": "Modified",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Samsung Electronics mTower v0.3.0 and earlier was discovered to contain a NULL pointer dereference via the function TEE_AllocateTransientObject."
+                },
+                {
+                    "lang": "es",
+                    "value": "Se ha detectado que Samsung Electronics mTower versiones v0.3.0 y anteriores, conten\u00edan una desreferencia de puntero NULL por medio de la funci\u00f3n TEE_AllocateTransientObject"
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                            "baseScore": 7.5,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "NONE",
+                            "integrityImpact": "NONE",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 3.6
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "nvd@nist.gov",
+                    "type": "Primary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-476"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:mtower:*:*:*:*:*:*:*:*",
+                                    "versionEndIncluding": "0.3.0",
+                                    "matchCriteriaId": "8C72C53B-9CF2-4F9A-90C1-3A1FE236BA5B"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://github.com/Samsung/mTower",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/lib/libutee/tee_api_objects.c#L223",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://security.samsungmobile.com/securityUpdate.smsb",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Not Applicable"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/lib/libutee/tee_api_objects.c#L223",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://security.samsungmobile.com/securityUpdate.smsb",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Not Applicable"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2022-36622",
+            "sourceIdentifier": "cve@mitre.org",
+            "published": "2022-09-01T21:15:10.407",
+            "lastModified": "2024-11-21T07:13:25.800",
+            "vulnStatus": "Modified",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Samsung Electronics mTower v0.3.0 and earlier was discovered to contain a NULL pointer dereference via the function TEE_GetObjectInfo1."
+                },
+                {
+                    "lang": "es",
+                    "value": "Se ha detectado que Samsung Electronics mTower versiones v0.3.0 y anteriores, contienen una desreferencia de puntero NULL por medio de la funci\u00f3n TEE_GetObjectInfo1"
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                            "baseScore": 7.5,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "NONE",
+                            "integrityImpact": "NONE",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 3.6
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "nvd@nist.gov",
+                    "type": "Primary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-476"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:mtower:*:*:*:*:*:*:*:*",
+                                    "versionEndIncluding": "0.3.0",
+                                    "matchCriteriaId": "8C72C53B-9CF2-4F9A-90C1-3A1FE236BA5B"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://github.com/Samsung/mTower",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/lib/libutee/tee_api_objects.c#L84",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Patch",
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/tee/tee_svc.c#L965",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Patch",
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://security.samsungmobile.com/securityUpdate.smsb",
+                    "source": "cve@mitre.org",
+                    "tags": [
+                        "Not Applicable"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/lib/libutee/tee_api_objects.c#L84",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Patch",
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://github.com/Samsung/mTower/blob/18f4b592a8a973ce5972f4e2658ea0f6e3686284/tee/tee/tee_svc.c#L965",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Patch",
+                        "Third Party Advisory"
+                    ]
+                },
+                {
+                    "url": "https://security.samsungmobile.com/securityUpdate.smsb",
+                    "source": "af854a3a-2127-422b-91ae-364da2661108",
+                    "tags": [
+                        "Not Applicable"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54438",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:24.167",
+            "lastModified": "2025-07-30T20:21:50.090",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Samsung Electronics MagicINFO 9 Server allows Upload a Web Shell to a Web Server.This issue affects MagicINFO 9 Server: less than 21.1080.0"
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido ('Path Traversal') en Samsung Electronics MagicINFO 9 Server permite cargar un shell web a un servidor web. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0"
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-22"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54439",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:25.783",
+            "lastModified": "2025-07-30T20:21:41.010",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 8.8,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "LOW",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 2.8,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54440",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:25.920",
+            "lastModified": "2025-07-30T20:21:18.083",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch",
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54441",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.060",
+            "lastModified": "2025-07-30T20:21:05.060",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 8.8,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "LOW",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 2.8,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch",
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54442",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.213",
+            "lastModified": "2025-07-30T20:20:46.440",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch",
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54443",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.360",
+            "lastModified": "2025-07-30T20:20:33.727",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Samsung Electronics MagicINFO 9 Server allows Upload a Web Shell to a Web Server.This issue affects MagicINFO 9 Server: less than 21.1080.0"
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido ('Path Traversal') en Samsung Electronics MagicINFO 9 Server permite cargar un shell web a un servidor web. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0"
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-22"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch",
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54444",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.500",
+            "lastModified": "2025-07-30T20:20:20.893",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54446",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.787",
+            "lastModified": "2025-07-28T16:52:43.593",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Samsung Electronics MagicINFO 9 Server allows Upload a Web Shell to a Web Server.This issue affects MagicINFO 9 Server: less than 21.1080.0"
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido ('Path Traversal') en Samsung Electronics MagicINFO 9 Server permite cargar un shell web a un servidor web. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0"
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-22"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54447",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:26.927",
+            "lastModified": "2025-07-28T16:56:58.893",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 8.1,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "HIGH",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 2.2,
+                        "impactScore": 5.9
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54448",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.077",
+            "lastModified": "2025-07-28T16:58:02.920",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54449",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.220",
+            "lastModified": "2025-07-28T17:25:47.920",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Unrestricted Upload of File with Dangerous Type vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de carga sin restricciones de archivos con tipos peligrosos en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-434"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54450",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.373",
+            "lastModified": "2025-07-28T17:26:02.210",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido ('Path Traversal') en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 7.2,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "HIGH",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 1.2,
+                        "impactScore": 5.9
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-22"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54451",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.517",
+            "lastModified": "2025-07-28T14:24:17.133",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Control of Generation of Code ('Code Injection') vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de control inadecuado de generaci\u00f3n de c\u00f3digo ('Inyecci\u00f3n de c\u00f3digo') en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-94"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54452",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.660",
+            "lastModified": "2025-07-28T14:27:23.020",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Authentication vulnerability in Samsung Electronics MagicINFO 9 Server allows Authentication Bypass.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de autenticaci\u00f3n incorrecta en Samsung Electronics MagicINFO 9 Server permite la omisi\u00f3n de la autenticaci\u00f3n. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+                            "baseScore": 7.3,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "LOW",
+                            "integrityImpact": "LOW",
+                            "availabilityImpact": "LOW"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 3.4
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-287"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54453",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.800",
+            "lastModified": "2025-07-28T14:28:51.520",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Samsung Electronics MagicINFO 9 Server allows Code Injection.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de limitaci\u00f3n incorrecta de una ruta a un directorio restringido ('Path Traversal') en Samsung Electronics MagicINFO 9 Server permite la inyecci\u00f3n de c\u00f3digo. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 8.8,
+                            "baseSeverity": "HIGH",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "LOW",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 2.8,
+                        "impactScore": 5.9
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-22"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Patch"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54454",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:27.947",
+            "lastModified": "2025-07-28T17:25:31.070",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Use of Hard-coded Credentials vulnerability in Samsung Electronics MagicINFO 9 Server allows Authentication Bypass.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de uso de credenciales codificadas de forma r\u00edgida en Samsung Electronics MagicINFO 9 Server permite la omisi\u00f3n de la autenticaci\u00f3n. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+                            "baseScore": 9.1,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "NONE"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.2
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-798"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "CVE-2025-54455",
+            "sourceIdentifier": "PSIRT@samsung.com",
+            "published": "2025-07-23T06:15:28.083",
+            "lastModified": "2025-07-28T17:25:40.427",
+            "vulnStatus": "Analyzed",
+            "cveTags": [],
+            "descriptions": [
+                {
+                    "lang": "en",
+                    "value": "Use of Hard-coded Credentials vulnerability in Samsung Electronics MagicINFO 9 Server allows Authentication Bypass.This issue affects MagicINFO 9 Server: less than 21.1080.0."
+                },
+                {
+                    "lang": "es",
+                    "value": "La vulnerabilidad de uso de credenciales codificadas de forma r\u00edgida en Samsung Electronics MagicINFO 9 Server permite la omisi\u00f3n de la autenticaci\u00f3n. Este problema afecta a MagicINFO 9 Server: anterior a 21.1080.0."
+                }
+            ],
+            "metrics": {
+                "cvssMetricV31": [
+                    {
+                        "source": "PSIRT@samsung.com",
+                        "type": "Secondary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+                            "baseScore": 9.1,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "NONE"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.2
+                    },
+                    {
+                        "source": "nvd@nist.gov",
+                        "type": "Primary",
+                        "cvssData": {
+                            "version": "3.1",
+                            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                            "baseScore": 9.8,
+                            "baseSeverity": "CRITICAL",
+                            "attackVector": "NETWORK",
+                            "attackComplexity": "LOW",
+                            "privilegesRequired": "NONE",
+                            "userInteraction": "NONE",
+                            "scope": "UNCHANGED",
+                            "confidentialityImpact": "HIGH",
+                            "integrityImpact": "HIGH",
+                            "availabilityImpact": "HIGH"
+                        },
+                        "exploitabilityScore": 3.9,
+                        "impactScore": 5.9
+                    }
+                ]
+            },
+            "weaknesses": [
+                {
+                    "source": "PSIRT@samsung.com",
+                    "type": "Secondary",
+                    "description": [
+                        {
+                            "lang": "en",
+                            "value": "CWE-798"
+                        }
+                    ]
+                }
+            ],
+            "configurations": [
+                {
+                    "nodes": [
+                        {
+                            "operator": "OR",
+                            "negate": false,
+                            "cpeMatch": [
+                                {
+                                    "vulnerable": true,
+                                    "criteria": "cpe:2.3:a:samsung:magicinfo_9_server:*:*:*:*:*:*:*:*",
+                                    "versionEndExcluding": "21.1080.0",
+                                    "matchCriteriaId": "7F55E93E-E72F-493F-9693-F36BAE4491BE"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "references": [
+                {
+                    "url": "https://security.samsungtv.com/securityUpdates",
+                    "source": "PSIRT@samsung.com",
+                    "tags": [
+                        "Vendor Advisory"
+                    ]
+                }
+            ]
+        }
+    ],
+    "Intel Corporate_Unknown": []
+}
